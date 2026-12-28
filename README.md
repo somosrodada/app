@@ -4,7 +4,7 @@ Rutas en grupo, en moto o en coche: el mapa con todo el grupo, las indicaciones 
 
 **[Descargar la última versión](https://github.com/somosrodada/app/releases/latest)**
 
-1. Abre ese enlace en el móvil y baja `rodada.apk`.
+1. Abre ese enlace en el móvil y baja el archivo que acaba en `.apk`.
 2. Ábrelo. Android te pedirá permiso para instalar aplicaciones desde el navegador: es lo normal fuera de Google Play.
 3. Cuando haya una versión nueva, la app te avisa en Inicio.
 
