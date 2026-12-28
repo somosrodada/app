@@ -1,4 +1,4 @@
-# Rodada para Android
+# EnRodada para Android
 
 Rutas en grupo, en moto o en coche: el mapa con todo el grupo, las indicaciones y las paradas, también con la pantalla apagada.
 
@@ -10,4 +10,4 @@ Rutas en grupo, en moto o en coche: el mapa con todo el grupo, las indicaciones 
 
 Hace falta Android 7 o posterior. Es una versión de prueba, y hablar con el grupo está por llegar.
 
-Sin instalar nada, Rodada también funciona en el navegador: [somosrodada.github.io](https://somosrodada.github.io) · [Privacidad](https://somosrodada.github.io/privacidad)
+Sin instalar nada, EnRodada también funciona en el navegador: [somosrodada.github.io](https://somosrodada.github.io) · [Privacidad](https://somosrodada.github.io/privacidad)
